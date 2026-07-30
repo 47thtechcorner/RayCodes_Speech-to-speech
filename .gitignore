@@ -1,0 +1,28 @@
+# Python / Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Local cache and temporary directories
+temp_cache/
+D:/temp_cache/
+*.log
+*.wav
+*.mp3
+*.pt
+*.onnx
+*.bin
+*.safetensors
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
